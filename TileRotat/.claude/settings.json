@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sips -g pixelWidth -g pixelHeight /Users/hades/Desktop/Code/26/04/0405-1/TileRotat/TileRotat/Assets.xcassets/circle-tile-1.imageset/circle-tile-1.png)",
+      "Bash(xcodebuild -project TileRotat.xcodeproj -scheme TileRotat -destination 'generic/platform=iOS Simulator' -sdk iphonesimulator build)",
+      "Bash(xcodebuild -scheme TileRotat -destination 'platform=iOS Simulator,name=iPhone 16' build)",
+      "Bash(xcodebuild -project TileRotat.xcodeproj -scheme TileRotat -sdk iphonesimulator -destination 'platform=iOS Simulator,name=iPhone 16' build)"
+    ],
+    "additionalDirectories": [
+      "/Users/hades/.claude/plans"
+    ]
+  }
+}

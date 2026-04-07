@@ -1,0 +1,22 @@
+PODS:
+  - Alamofire (5.11.1)
+  - AppsFlyerFramework (6.17.9):
+    - AppsFlyerFramework/Main (= 6.17.9)
+  - AppsFlyerFramework/Main (6.17.9)
+
+DEPENDENCIES:
+  - Alamofire
+  - AppsFlyerFramework
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - AppsFlyerFramework
+
+SPEC CHECKSUMS:
+  Alamofire: eec6cd8f73b242b59e34153a606a909eb9864b14
+  AppsFlyerFramework: 4f9a8237d40e9093941aef760cd77d606238aedd
+
+PODFILE CHECKSUM: 6e8e0e9133b0e73d050e479267c182fc16b398ee
+
+COCOAPODS: 1.16.2
